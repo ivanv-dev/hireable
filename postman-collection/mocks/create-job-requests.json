@@ -1,0 +1,37 @@
+{
+  "senior_java_developer": {
+    "title": "Senior Java Developer",
+    "description": "We are looking for an experienced Java developer to join our dynamic team. The ideal candidate will have expertise in Spring Boot, microservices architecture, and cloud technologies.",
+    "salaryLowerEnd": 75000.00,
+    "salaryHigherEnd": 95000.00,
+    "level": "SENIOR"
+  },
+  "junior_frontend_developer": {
+    "title": "Junior Frontend Developer",
+    "description": "Entry-level position for a passionate frontend developer. Experience with React, HTML5, CSS3, and JavaScript required. Great opportunity to grow in a supportive environment.",
+    "salaryLowerEnd": 45000.00,
+    "salaryHigherEnd": 55000.00,
+    "level": "JUNIOR"
+  },
+  "devops_engineer": {
+    "title": "DevOps Engineer",
+    "description": "Mid-level DevOps engineer needed to manage our CI/CD pipelines, cloud infrastructure, and monitoring systems. Experience with AWS, Docker, and Kubernetes preferred.",
+    "salaryLowerEnd": 60000.00,
+    "salaryHigherEnd": 80000.00,
+    "level": "MEDIOR"
+  },
+  "ui_ux_designer": {
+    "title": "UI/UX Designer",
+    "description": "Creative UI/UX designer to design intuitive and engaging user interfaces. Proficiency in Figma, Adobe Creative Suite, and user research methodologies required.",
+    "salaryLowerEnd": 50000.00,
+    "salaryHigherEnd": 70000.00,
+    "level": "MEDIOR"
+  },
+  "mobile_developer": {
+    "title": "React Native Developer",
+    "description": "Experienced mobile developer specializing in React Native development. Should have published apps on both iOS and Android platforms.",
+    "salaryLowerEnd": 55000.00,
+    "salaryHigherEnd": 75000.00,
+    "level": "MEDIOR"
+  }
+}

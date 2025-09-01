@@ -1,0 +1,48 @@
+{
+  "senior_jobs": [
+    {
+      "id": 1,
+      "title": "Senior Java Developer",
+      "description": "We are looking for an experienced Java developer to join our dynamic team. The ideal candidate will have expertise in Spring Boot, microservices architecture, and cloud technologies.",
+      "salaryLowerEnd": 75000.00,
+      "salaryHigherEnd": 95000.00,
+      "level": "SENIOR"
+    },
+    {
+      "id": 5,
+      "title": "Data Scientist",
+      "description": "Senior data scientist position for analyzing complex datasets and building machine learning models. PhD in Computer Science or related field preferred.",
+      "salaryLowerEnd": 90000.00,
+      "salaryHigherEnd": 120000.00,
+      "level": "SENIOR"
+    }
+  ],
+  "medior_jobs": [
+    {
+      "id": 3,
+      "title": "DevOps Engineer",
+      "description": "Mid-level DevOps engineer needed to manage our CI/CD pipelines, cloud infrastructure, and monitoring systems. Experience with AWS, Docker, and Kubernetes preferred.",
+      "salaryLowerEnd": 60000.00,
+      "salaryHigherEnd": 80000.00,
+      "level": "MEDIOR"
+    },
+    {
+      "id": 4,
+      "title": "Full Stack Developer",
+      "description": "Experienced full stack developer to work on both frontend and backend technologies. Strong skills in React, Node.js, and database design required.",
+      "salaryLowerEnd": 65000.00,
+      "salaryHigherEnd": 85000.00,
+      "level": "MEDIOR"
+    }
+  ],
+  "junior_jobs": [
+    {
+      "id": 2,
+      "title": "Junior Frontend Developer",
+      "description": "Entry-level position for a passionate frontend developer. Experience with React, HTML5, CSS3, and JavaScript required. Great opportunity to grow in a supportive environment.",
+      "salaryLowerEnd": 45000.00,
+      "salaryHigherEnd": 55000.00,
+      "level": "JUNIOR"
+    }
+  ]
+}
